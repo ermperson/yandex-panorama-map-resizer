@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>Yandex Panorama Map Resizer</title>
+</head>
+<body>
+  <header class="header">
+    <div class="logo" aria-hidden="true">
+      <span class="logo__panorama"></span>
+      <span class="logo__grip"></span>
+      <span class="logo__map"></span>
+    </div>
+    <div>
+      <h1>Панорама: высота карты</h1>
+      <p class="subtitle">Яндекс.Карты <span class="version" id="version"></span></p>
+    </div>
+  </header>
+
+  <label class="row" for="enabled">
+    <span class="row__text">
+      <span class="row__title">Перетаскивание включено</span>
+      <span class="row__hint">Полоска над картой в режиме панорамы</span>
+    </span>
+    <span class="switch">
+      <input type="checkbox" id="enabled">
+      <span class="switch__track" aria-hidden="true"></span>
+    </span>
+  </label>
+
+  <button id="reset" class="button" type="button">Сбросить высоту</button>
+
+  <button id="open-folder" class="button" type="button">Открыть папку расширения</button>
+  <p class="path" id="folder-path" title="Нажмите, чтобы скопировать путь"></p>
+
+  <p class="note" id="note">
+    Потяните за полоску, чтобы изменить высоту карты.<br>
+    Двойной клик по полоске — сброс.
+  </p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

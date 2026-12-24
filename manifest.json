@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Yandex Panorama Map Resizer",
+  "short_name": "Panorama Map Resizer",
+  "version": "1.0.3",
+  "description": "Меняйте высоту карты в режиме панорамы Яндекс.Карт перетаскиванием границы — как в Google Картах.",
+  "minimum_chrome_version": "102",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Yandex Panorama Map Resizer",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://yandex.ru/maps*",
+        "*://yandex.com/maps*",
+        "*://yandex.by/maps*",
+        "*://yandex.kz/maps*",
+        "*://yandex.uz/maps*",
+        "*://yandex.com.tr/maps*",
+        "*://yandex.az/maps*",
+        "*://yandex.md/maps*",
+        "*://yandex.lt/maps*",
+        "*://yandex.lv/maps*",
+        "*://yandex.ee/maps*",
+        "*://yandex.fr/maps*",
+        "*://maps.yandex.ru/*",
+        "*://maps.yandex.com/*"
+      ],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
